@@ -1,0 +1,31 @@
+* {
+  box-sizing: border-box;
+}
+
+#div1 {
+  display: flex;
+  flex-wrap: wrap; /* ছোট স্ক্রিনে ভাঙবে */
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  border: 2px solid black;
+  padding: 5px;
+  gap: 5px; /* video আর text এর মাঝে একটু ফাঁকা */
+}
+
+video {
+  width: 330px;
+  height: 250px;
+  border: 1px solid gray;
+}
+
+#div2 {
+  border: 2px solid black;
+  width: 330px;
+  height: 180px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  text-align: center;
+}
